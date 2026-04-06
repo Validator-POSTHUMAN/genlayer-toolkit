@@ -130,3 +130,9 @@ PRECHECK: OK
 - toolkit.sh — main CLI (all logic)
 - examples/ — templates
 - docs/ — minimal docs
+
+  <img width="1868" height="501" alt="image" src="https://github.com/user-attachments/assets/2bf03199-27bd-402d-9aa4-1dabbd265362" />
+
+  <img width="1876" height="825" alt="image" src="https://github.com/user-attachments/assets/1b59dad7-8ed4-4d7e-a15d-6b7e2a5c3389" />
+
+
